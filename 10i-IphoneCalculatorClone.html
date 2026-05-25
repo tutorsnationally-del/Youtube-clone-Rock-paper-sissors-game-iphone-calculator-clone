@@ -1,0 +1,378 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+
+  <style>
+    body {
+      margin: 0;
+      background-color: black;
+    }
+
+    .bf3css {
+      height: 49px;
+      width: 49px;
+      border: none;
+      font-size: 20px;
+      border-radius: 50px;
+      background-color: rgb(212, 212, 210);
+      color: rgb(28, 28, 28);
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+
+    .bf3css:hover {
+      opacity: 0.8;
+      transform: scale(1.02);
+    }
+
+    .bf3css:active {
+      opacity: 0.6;
+      transform: scale(0.98);
+    }
+
+    .b1-9css {
+      height: 49px;
+      width: 49px;
+      border: none;
+      font-size: 20px;
+      border-radius: 50px;
+      background-color: rgb(80, 80, 80);
+      color: white;
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+
+    .b1-9css:hover {
+      opacity: 0.8;
+      transform: scale(1.02);
+    }
+
+    .b1-9css:active {
+      opacity: 0.6;
+      transform: scale(0.98);
+    }
+
+    .funcss {
+      height: 49px;
+      width: 49px;
+      border: none;
+      font-size: 25px;
+      border-radius: 50px;
+      background-color: rgb(255, 149, 0);
+      color: white;
+      cursor: pointer;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+
+    .funcss:hover {
+      opacity: 0.8;
+      transform: scale(1.02);
+    }
+
+    .funcss:active {
+      opacity: 0.6;
+      transform: scale(0.98);
+    }
+
+    .b0css {
+      height: 49px;
+      width: 103px;
+      border: none;
+      font-size: 20px;
+      border-radius: 50px;
+      background-color: rgb(80, 80, 80);
+      color: white;
+      cursor: pointer;
+      grid-column: span 2;
+      text-align: left;
+      padding-left: 20px;
+      transition: opacity 0.15s, transform 0.1s;
+    }
+
+    .b0css:hover {
+      opacity: 0.8;
+      transform: scale(1.02);
+    }
+
+    .b0css:active {
+      opacity: 0.6;
+      transform: scale(0.98);
+    }
+
+    .dmaincss {
+      width: 215px;
+      height: 466px;
+      background-color: rgb(28, 28, 28);
+      border-radius: 40px;
+      margin: 50px;
+      padding: 10px;
+      display: flex;
+      flex-direction: column;
+      justify-content: flex-end;
+    }
+
+    .in1css {
+      width: 100%;
+      color: white;
+      background-color: transparent;
+      border: none;
+      font-family: arial;
+      font-size: 50px;
+      text-align: right;
+      padding: 0;
+      outline: none;
+      caret-color: transparent;
+    }
+
+    .d1css {
+      width: 100%;
+      margin: 5px 0;
+    }
+
+    .d2css {
+      height: 280px;
+      display: grid;
+      grid-template-rows: repeat(5, 1fr);
+      grid-template-columns: repeat(4, 1fr);
+      place-items: center;
+      padding-bottom: 30px;
+    }
+
+    button {
+      margin: 2px;
+    }
+  </style>
+</head>
+
+<body>
+  <div class="dmaincss">
+    <div class="d1css">
+      <input class="in1css js-in" type="text" readonly>
+    </div>
+    <div class="d2css">
+      <button onclick="clearDisplay();" class="bf3css">C</button>
+      <button onclick="changeSign();" class="bf3css">+/-</button>
+      <button onclick="display('%');" class="bf3css">&percnt;</button>
+      <button onclick="display('/');" class="funcss">&divide;</button>
+      <button onclick="display('7');" class="b1-9css">7</button>
+      <button onclick="display('8');" class="b1-9css">8</button>
+      <button onclick="display('9');" class="b1-9css">9</button>
+      <button onclick="display('*');" class="funcss">&times;</button>
+      <button onclick="display('4');" class="b1-9css">4</button>
+      <button onclick="display('5');" class="b1-9css">5</button>
+      <button onclick="display('6');" class="b1-9css">6</button>
+      <button onclick="display('-');" class="funcss">&minus;</button>
+      <button onclick="display('1');" class="b1-9css">1</button>
+      <button onclick="display('2');" class="b1-9css">2</button>
+      <button onclick="display('3');" class="b1-9css">3</button>
+      <button onclick="display('+');" class="funcss">&plus;</button>
+      <button onclick="display('0');" class="b0css">0</button>
+      <button onclick="display('.');" class="b1-9css">.</button>
+      <button onclick="calculate();" class="funcss">&equals;</button>
+    </div>
+  </div>
+
+  <script>
+    let screen = document.querySelector('.js-in');
+
+    function display(value) {
+      screen.value += value;
+    }
+
+    function clearDisplay() {
+      screen.value = '';
+    }
+
+    function calculate() {
+      screen.value = eval(screen.value);
+    }
+
+    function changeSign() {
+      screen.value = eval(screen.value * -1);
+    }
+
+  </script>
+</body>
+
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+<!-- 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>iPhone Calculator</title>
+<style>
+  body {
+    margin: 0;
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: black;
+    font-family: -apple-system, BlinkMacSystemFont, sans-serif;
+  }
+
+  .calculator {
+    width: 320px;
+    background: black;
+    padding: 20px;
+    border-radius: 30px;
+  }
+
+  .display {
+    color: white;
+    font-size: 64px;
+    text-align: right;
+    padding: 20px 10px;
+    min-height: 80px;
+    overflow-x: auto;
+  }
+
+  .buttons {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 12px;
+  }
+
+  button {
+    height: 65px;
+    border-radius: 50%;
+    border: none;
+    font-size: 26px;
+    cursor: pointer;
+  }
+
+  .gray { background: #a5a5a5; color: black; }
+  .dark { background: #333333; color: white; }
+  .orange { background: #ff9f0a; color: white; }
+
+  .zero {
+    grid-column: span 2;
+    border-radius: 40px;
+    text-align: left;
+    padding-left: 28px;
+  }
+
+  button:active {
+    filter: brightness(1.2);
+  }
+</style>
+</head>
+<body>
+
+<div class="calculator">
+  <div id="display" class="display">0</div>
+
+  <div class="buttons">
+    <button class="gray" onclick="clearAll()">AC</button>
+    <button class="gray" onclick="toggleSign()">±</button>
+    <button class="gray" onclick="percent()">%</button>
+    <button class="orange" onclick="setOperator('/')">÷</button>
+
+    <button class="dark" onclick="inputNumber('7')">7</button>
+    <button class="dark" onclick="inputNumber('8')">8</button>
+    <button class="dark" onclick="inputNumber('9')">9</button>
+    <button class="orange" onclick="setOperator('*')">×</button>
+
+    <button class="dark" onclick="inputNumber('4')">4</button>
+    <button class="dark" onclick="inputNumber('5')">5</button>
+    <button class="dark" onclick="inputNumber('6')">6</button>
+    <button class="orange" onclick="setOperator('-')">−</button>
+
+    <button class="dark" onclick="inputNumber('1')">1</button>
+    <button class="dark" onclick="inputNumber('2')">2</button>
+    <button class="dark" onclick="inputNumber('3')">3</button>
+    <button class="orange" onclick="setOperator('+')">+</button>
+
+    <button class="dark zero" onclick="inputNumber('0')">0</button>
+    <button class="dark" onclick="inputDot()">.</button>
+    <button class="orange" onclick="calculate()">=</button>
+  </div>
+</div>
+
+<script>
+  let current = '0';
+  let previous = null;
+  let operator = null;
+
+  const display = document.getElementById('display');
+
+  function updateDisplay() {
+    display.textContent = current;
+  }
+
+  function inputNumber(num) {
+    if (current === '0') current = num;
+    else current += num;
+    updateDisplay();
+  }
+
+  function inputDot() {
+    if (!current.includes('.')) current += '.';
+    updateDisplay();
+  }
+
+  function clearAll() {
+    current = '0';
+    previous = null;
+    operator = null;
+    updateDisplay();
+  }
+
+  function toggleSign() {
+    current = (parseFloat(current) * -1).toString();
+    updateDisplay();
+  }
+
+  function percent() {
+    current = (parseFloat(current) / 100).toString();
+    updateDisplay();
+  }
+
+  function setOperator(op) {
+    previous = current;
+    operator = op;
+    current = '0';
+  }
+
+  function calculate() {
+    if (!operator || previous === null) return;
+
+    let result;
+    const prev = parseFloat(previous);
+    const curr = parseFloat(current);
+
+    switch (operator) {
+      case '+': result = prev + curr; break;
+      case '-': result = prev - curr; break;
+      case '*': result = prev * curr; break;
+      case '/': result = prev / curr; break;
+    }
+
+    current = result.toString();
+    operator = null;
+    previous = null;
+    updateDisplay();
+  }
+</script>
+
+</body>
+</html> -->

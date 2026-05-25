@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Practise</title>
+        <style>
+            p{
+                font-family: arial;
+            }
+            body {
+                margin: 0;
+            }
+
+            .dp {
+                width: 50px;
+                border: none;
+                height: 50px;
+                object-fit: cover;
+                object-position: bottom;
+                border-width: 1px;
+                border-radius: 25px;
+                vertical-align: middle;
+            }
+
+            .searchbox {
+                border: none;
+                padding: 8px;
+                padding-left: 10px;
+                vertical-align: middle;
+            }
+
+             .tweet-button {
+                background-color: rgb(104, 143, 249);
+                color: white;
+                border: none;
+                border-radius: 18px;
+                padding: 8px;
+                padding-left: 10px;
+                padding-right: 10px;
+                cursor: pointer;
+                font-weight: bold;
+                font-size: 12px;
+                transition: box-shadow 0.17s;
+                vertical-align: middle;
+            }
+            .tweet-button:hover {
+                box-shadow: 0 0 10px rgba(0, 0, 0, 0.15);
+            }
+            .tweet-button:active {
+                opacity: 0.8;
+            }
+
+            .searchbar {
+                font-size: 15px;
+                margin-right: 20px;
+                width: 350px;
+                padding: 10px;
+                margin-bottom: 50px;
+                margin-top: 20px;
+                padding-left: 15px;
+                border-radius: 25px;
+                border: none;
+                box-shadow: 0 0 6px rgba(0,0,0,0.15);
+                display: block;
+            }
+
+            .namebox,
+            .emailbox {
+                display: block;
+                margin-bottom: 10px;
+                margin-top: 10px;
+            }
+
+            .nobox,
+            .yesbox {
+                display: inline-block;
+            }
+
+            .tweet-box {
+                border: none;
+                border-radius: 4px;
+                box-shadow: 0px 0px 7px rgba(0, 0, 0, 0.15);
+                width: 300px;
+                padding: 10px;
+                margin-bottom: 50px;
+                transition: padding 0.15s;
+            }
+            .tweet-box:hover {
+                padding: 15px;
+            }
+
+            .profile-pic {
+                width: 100px;
+                border:  none;
+                height: 100px;
+                object-fit: cover;
+                object-position: bottom;
+            }
+    
+           .name-suggestion {
+                font-family: arial;
+                font-weight: bold;
+                font-size: 10px;
+                margin: 2px 0px 0px 4px;
+            }
+
+            .mutual-suggestion {
+                font-family: arial;
+                font-size: 8px;
+                color: rgb(114, 99, 99);
+                margin: 3px 0px 0px 4px;
+            }
+
+            .addfriend {
+                margin: 3px 0px 5px 4px;
+                font-family: arial;
+                font-size: 6px;
+                color: white;
+                background-color: rgb(85, 130, 243);
+                border: none;
+                border-radius: 2px;
+                padding: 4px 6px 4px 6px;
+                cursor: pointer;
+            }
+
+            .suggestion {
+                margin: 50px 5px 0px 5px;
+                display: inline-block;
+                width: 100px;
+                border: none;
+                box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.2);
+                border-radius: 2px;
+                transition: padding 0.15s;
+                padding: 3px;
+            }
+            .suggestion:hover {
+                padding: 5px;
+            }
+
+            .dad10,
+            .Practise12b {
+                border: none;
+                box-shadow: 0px 0px 4px rgba(0, 0, 0, 0.2);
+                border-radius: 2px;
+                padding: 8px;
+                width: 200px;
+                margin-top: 40px;
+                margin-left: 40px;
+                display: inline-block;
+                vertical-align: top;
+                
+            }
+            .Practise10{
+                width: 200px;
+                margin-bottom: 10px;
+            }
+
+            .d1 {
+                display: inline-block;
+                width: 40px;
+                vertical-align: middle;
+            }
+            .d2 {
+                display: inline-block;
+                margin-left: 5px;
+                width: 60px;
+                vertical-align: middle;
+            }
+            .d3 {
+                display: inline-block;
+                vertical-align: middle;
+                margin-left: 30px;
+            }
+
+            .e1 {
+                border-radius: 100px;
+                width: 100%;
+                margin: 0px;
+                height: 40px;
+                object-fit: cover;
+                object-position: bottom;
+            }
+            .e2 {
+                font-size: 12px;
+                margin: 0px;
+                margin-bottom: 3px;
+            }
+            .e3{
+                font-size: 12px;
+                color: rgb(153, 139, 139);
+                margin: 0px;
+                margin-bottom: 3px;
+            }
+            .e4{
+                font-size: 10px;
+                color: rgb(153, 139, 139);
+                margin: 0px;
+                margin-bottom: 3px;
+            }
+            .e5 {
+                color: white;
+                background-color: rgb(124, 124, 216);
+                padding: 4px 6px 4px 6px;
+                cursor: pointer;
+                border: none;
+                border-radius: 3px;
+                font-size: 10px;
+                font-weight: bold;
+            }
+
+            .practise12 {
+                margin-top: 30px;
+                display: flex;
+                justify-content: space-between;
+                flex-direction: row;
+                background-color: purple;
+                align-items: center;
+                margin-bottom: 50px;
+                height: 65px;
+                width: 850px;
+                margin-left: 30px;
+                border-radius: 4px;
+            }
+            .left {
+                font-weight: bold;
+                color: white;
+                margin-left: 15px;
+            }
+            .right {
+                margin-right: 15px;
+            }
+            .search12{
+                padding: 8px 10px 8px 18px;
+                border: none;
+                border-radius: 25px;
+                width: 500px;
+            }
+            .download-button {
+                color: white;
+                padding: 8px 10px 8px 10px;
+                border-radius: 3px;
+                border: solid;
+                border-width: 1px;
+                background-color: purple;
+                cursor: pointer;
+            }
+
+            .practise12b {
+                display: flex;
+                flex-direction: column;
+                height: 180px;
+                justify-content: space-between;
+            }
+
+        </style>
+    </head>
+    <body>
+        
+        <input class="searchbar" type="text" placeholder="Search Google or type a URL">
+        <div class="tweet-box">     
+            <img class="dp" src="WhatsApp Image 2025-02-23 at 14.24.14_c77b2af9.jpg">
+            <input class="searchbox" type="text" placeholder="Whats's happening?">
+            <button class="tweet-button">Tweet</button>
+        </div>
+        <input class="namebox" type="text" placeholder="Name">
+        <input class="emailbox" type="email" placeholder="Email">
+        <button class="yesbox">Yes</button>
+        <button class="nobox">No</button>
+
+        <div class="suggestion">
+            <img class="profile-pic" src="WhatsApp Image 2025-02-23 at 14.24.14_c77b2af9.jpg">
+            <p class="name-suggestion">Haider Ali</p>
+            <p class="mutual-suggestion">2 mutual friends</p>
+            <button class="addfriend">Add Friend</button>
+        </div>
+        <div class="suggestion">
+            <img class="profile-pic" src="WhatsApp Image 2025-02-23 at 14.24.14_c77b2af9.jpg">
+            <p class="name-suggestion">Haider Ali</p>
+            <p class="mutual-suggestion">2 mutual friends</p>
+            <button class="addfriend">Add Friend</button>
+        </div>
+
+        <div class="dad10">
+            <div class="Practise10">
+                <div class="d1">
+                    <img class="e1" src="WhatsApp Image 2025-02-23 at 14.24.14_c77b2af9.jpg">
+                </div>
+                <div class="d2">
+                    <p class="e2"><strong>Haider Ali</strong></p>
+                    <p class="e3">Student</p>
+                    <p class="e4">Popular</p>
+                </div>
+                <div class="d3">
+                    <button class="e5">Follow</button>
+                </div>
+            </div>
+            <div class="Practise10">
+                <div class="d1">
+                    <img class="e1" src="WhatsApp Image 2025-02-23 at 14.24.14_c77b2af9.jpg">
+                </div>
+                <div class="d2">
+                    <p class="e2"><strong>Haider Ali</strong></p>
+                    <p class="e3">Student</p>
+                    <p class="e4">Popular</p>
+                </div>
+                <div class="d3">
+                    <button class="e5">Follow</button>
+                </div>
+            </div>
+            <div class="Practise10">
+                <div class="d1">
+                    <img class="e1" src="WhatsApp Image 2025-02-23 at 14.24.14_c77b2af9.jpg">
+                </div>
+                <div class="d2">
+                    <p class="e2"><strong>Haider Ali</strong></p>
+                    <p class="e3">Student</p>
+                    <p class="e4">Popular</p>
+                </div>
+                <div class="d3">
+                    <button class="e5">Follow</button>
+                </div>
+            </div>
+        </div>
+        
+        <div class="practise12">
+            <div class="left">
+                <p>Home</p>
+            </div>
+            <div class="middle">
+                <input class="search12" type="text" placeholder="Search">
+            </div>
+            <div class="right">
+                <button class="download-button">Download</button>
+            </div>
+        </div>
+
+        <div class="Practise12b" style="margin-bottom: 50px;">
+            <div class="practise12b">
+                <div class="">
+                    <div class="d1">
+                        <img class="e1" src="WhatsApp Image 2025-02-23 at 14.24.14_c77b2af9.jpg">
+                    </div>
+                    <div class="d2">
+                        <p class="e2"><strong>Haider Ali</strong></p>
+                        <p class="e3">Student</p>
+                        <p class="e4">Popular</p>
+                    </div>
+                    <div class="d3">
+                        <button class="e5">Follow</button>
+                    </div>
+                </div>
+                <div class="">
+                    <div class="d1">
+                        <img class="e1" src="WhatsApp Image 2025-02-23 at 14.24.14_c77b2af9.jpg">
+                    </div>
+                    <div class="d2">
+                        <p class="e2"><strong>Haider Ali</strong></p>
+                        <p class="e3">Student</p>
+                        <p class="e4">Popular</p>
+                    </div>
+                    <div class="d3">
+                        <button class="e5">Follow</button>
+                    </div>
+                </div>
+                <div class="">
+                    <div class="d1">
+                        <img class="e1" src="WhatsApp Image 2025-02-23 at 14.24.14_c77b2af9.jpg">
+                    </div>
+                    <div class="d2">
+                        <p class="e2"><strong>Haider Ali</strong></p>
+                        <p class="e3">Student</p>
+                        <p class="e4">Popular</p>
+                    </div>
+                    <div class="d3">
+                        <button class="e5">Follow</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+    </body>
+</html>
